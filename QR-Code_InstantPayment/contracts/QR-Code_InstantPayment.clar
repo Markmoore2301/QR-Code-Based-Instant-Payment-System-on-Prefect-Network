@@ -191,7 +191,6 @@
     })
   )
 )
-
 ;; Deposit funds to contract balance (for testing purposes)
 (define-public (deposit-funds (amount uint))
   (let ((current-balance (default-to u0 (get balance (map-get? user-balances { user: tx-sender })))))
