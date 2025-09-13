@@ -202,7 +202,6 @@
     (ok true)
   )
 )
-
 ;; Withdraw funds from contract balance
 (define-public (withdraw-funds (amount uint))
   (let ((current-balance (default-to u0 (get balance (map-get? user-balances { user: tx-sender })))))
