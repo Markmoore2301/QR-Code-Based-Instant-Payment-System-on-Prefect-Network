@@ -224,7 +224,6 @@
     (ok true)
   )
 )
-
 ;; Update system fee (contract owner only)
 (define-public (update-system-fee (new-fee-percentage uint))
   (begin
