@@ -99,7 +99,6 @@
     (ok true)
   )
 )
-
 ;; Create a QR code payment request
 (define-public (create-qr-payment-request 
   (qr-code-id (string-ascii 64))
