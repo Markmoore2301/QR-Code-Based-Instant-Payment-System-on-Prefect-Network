@@ -273,7 +273,6 @@
     (<= (len qr-code-id) u64)
   )
 )
-
 ;; Check if payment request is still valid
 (define-read-only (is-payment-valid (qr-code-id (string-ascii 64)))
   (match (map-get? payment-requests { qr-code-id: qr-code-id })
