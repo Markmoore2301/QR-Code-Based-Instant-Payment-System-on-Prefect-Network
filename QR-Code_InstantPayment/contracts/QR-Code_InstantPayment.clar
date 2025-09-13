@@ -131,7 +131,6 @@
     (ok { payment-id: payment-id, qr-code-id: qr-code-id })
   )
 )
-
 ;; Process payment by scanning QR code
 (define-public (process-qr-payment (qr-code-id (string-ascii 64)))
   (let (
