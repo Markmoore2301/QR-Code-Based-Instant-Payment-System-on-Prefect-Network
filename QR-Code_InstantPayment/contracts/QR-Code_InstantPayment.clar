@@ -214,7 +214,6 @@
     (ok true)
   )
 )
-
 ;; Cancel a payment request (merchant only)
 (define-public (cancel-payment-request (qr-code-id (string-ascii 64)))
   (let ((payment-request (unwrap! (map-get? payment-requests { qr-code-id: qr-code-id }) ERR_PAYMENT_NOT_FOUND)))
